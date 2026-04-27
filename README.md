@@ -32,6 +32,20 @@
 $ npm install
 ```
 
+## Environment Variables
+
+Before running the application, you need to set up a `.env` file in the project root. This file contains environment-specific variables such as secrets and database connection strings.
+
+1. Copy the provided `.env.example` file to `.env`:
+
+  ```bash
+  cp .env.example .env
+  ```
+
+2. Edit the `.env` file and fill in the required values (e.g., `JWT_SECRET`, `DATABASE_URL`, `PORT`).
+
+**Note:** Never commit your `.env` file to version control as it may contain sensitive information.
+
 ## Running the app
 
 ```bash
